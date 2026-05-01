@@ -1,0 +1,23 @@
+#gameModalContent {
+    background: linear-gradient(135deg, #fcac08 0%, #000 70%)
+}
+
+#gameModalContent h5, h6, small {
+    color: white;
+}
+
+#formNota span{
+    color: white;
+}
+
+.h6 {
+    color: white;
+}
+
+@media(min-width: 375px) and (max-width: 576px) {
+
+    .modal-dialog {
+        margin: 10px;
+    }
+}
+
